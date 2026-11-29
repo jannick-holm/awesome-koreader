@@ -214,6 +214,7 @@ server and more. ⭐ 3,6K+
 - [koreader/contrib: sudoku](https://github.com/koreader/contrib) - Sudoku game available in the official contrib collection.
 - [koreader/contrib: crosswords](https://github.com/koreader/contrib) - Crossword puzzle game in the contrib collection.
 - [koreader/contrib: word-search](https://github.com/koreader/contrib) - Word search puzzle in the contrib collection.
+- [Mahjong Solitaire](https://github.com/Quad-Plex/komahjong-solitaire) - Native Mahjong Solitaire (Shanghai) with 24 3D layouts, hints, undo, shuffle, auto-solve, scoring, and per-layout statistics for e-ink screens.
 - [solitaire.koplugin](https://github.com/Lalocaballero/solitaire.koplugin) - Brings the classic Klondike solitaire card game to your e-reader.
 
 ---
