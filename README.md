@@ -158,6 +158,7 @@ server and more. ⭐ 3,6K+
 - [beeminder.koplugin](https://github.com/koreader/koreader/tree/master/plugins/beeminder.koplugin) - Built-in Beeminder integration for reading goal tracking (ships with KOReader).
 - [kobo.koplugin](https://github.com/OGKevin/kobo.koplugin) - Enhances the Kobo reading experience with additional features and integrations. ⭐ 79+
 - [neodb.koplugin](https://github.com/neodb-social/neodb.koplugin) - Sync comment / rating / progress / notes / highlights to [NeoDB](https://neodb.net), an open-sourced read tracking service and a distributed community interconnected via ActivityPub and ATProto.
+- [tomo.koplugin](https://github.com/Tokeloshe/tomo) - A quiet social reading companion: genre rooms, notes left inside a book for its next reader, and handwritten pen pal letters.
 
 ---
 
