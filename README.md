@@ -93,6 +93,7 @@
 
 *Search and download books directly to your device.*
 
+- [ugnasreader.koplugin](https://github.com/liuchao0807/ugnas-koreader) - Browse a UGREEN NAS library, read PDF and EPUB books offline, and sync reading progress with the UGREEN mobile and web apps from KOReader on Kindle.
 - [zlibrary.koplugin](https://github.com/ZlibraryKO/zlibrary.koplugin) - Z-Library client for KOReader. Search and download books directly to your device. ⭐ 320+
 - [zlibrary.koplugin (OctoNezd)](https://github.com/OctoNezd/zlibrary.koplugin) - Alternative Z-Library client implementation for KOReader. ⭐ 193+
 - [zotero.koplugin](https://github.com/stelzch/zotero.koplugin) - Browse your Zotero collection on your e-reader and download papers and books. ⭐ 130+
