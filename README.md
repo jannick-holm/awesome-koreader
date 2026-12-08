@@ -135,7 +135,7 @@ server and more. ⭐ 3,6K+
 *Integrate vocabulary tools and spaced repetition systems.*
 
 - [anki.koplugin](https://github.com/Ajatt-Tools/anki.koplugin) - Generate Anki flashcards from words looked up in KOReader's built-in dictionary. Works with AnkiConnect. ⭐ 179+
-
+- [floatingtranslate.koplugin](https://github.com/Darking404/floatingtranslate.koplugin) - Compact floating translation card, supporting Google Translate, DeepL, and Gemini with automatic fallback and RTL support.
 ---
 
 ## RSS & Read-It-Later
