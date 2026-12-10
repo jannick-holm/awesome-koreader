@@ -175,6 +175,7 @@ server and more. ⭐ 3,6K+
 
 *Redesign menus, customize the interface, and create a more personal reading environment.*
 
+- [bookshelf.koplugin](https://github.com/AndyHazz/bookshelf.koplugin) - A customizable KOReader home screen for browsing your library by author, series, genre, or collection, with cover grids, lists, and bookshelf-style displays.
 - [ProjectTitle](https://github.com/joshuacant/ProjectTitle) - Feature-rich homescreen/library UI plugin that transforms the Cover Browser into a beautiful, customizable interface. Supports user patches for endless personalization. ⭐ High
 - [simpleui.koplugin](https://github.com/doctorhetfield-cmd/simpleui.koplugin) - Clean, distraction-free UI plugin that adds a dedicated Home Screen, a customizable bottom navigation bar, a top status bar, and a reworked library title bar for instant access to your library, history, and stats.
 - [Koreader-Menu-customizer](https://github.com/JoeBumm/Koreader-Menu-customizer) - Hide menus and plugins to simplify the KOReader UI and focus on reading. ⭐ 70+
