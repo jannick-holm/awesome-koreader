@@ -113,6 +113,7 @@
 - [grimmory](https://github.com/grimmory-tools/grimmory) - Self-Hosted app to manage library, edit metadata, OPDS server, custom progress sync
 server and more. ⭐ 3,6K+
 - [PageDrop](https://github.com/spandan-kumar/PageDrop) - Android app that finds books on your phone and sends them to KOReader on a jailbroken Kindle over Wi-Fi, using KOReader's built-in SSH server.
+- [gitnotes.koplugin](https://github.com/artengin/gitnotes.koplugin) - Sync Markdown notes from a GitHub repository and read them with working wikilinks, images and Obsidian formatting.
 
 ---
 
