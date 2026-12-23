@@ -96,6 +96,7 @@
 - [zlibrary.koplugin](https://github.com/ZlibraryKO/zlibrary.koplugin) - Z-Library client for KOReader. Search and download books directly to your device. ⭐ 320+
 - [zlibrary.koplugin (OctoNezd)](https://github.com/OctoNezd/zlibrary.koplugin) - Alternative Z-Library client implementation for KOReader. ⭐ 193+
 - [zotero.koplugin](https://github.com/stelzch/zotero.koplugin) - Browse your Zotero collection on your e-reader and download papers and books. ⭐ 130+
+- [KindleFetch.koplugin](https://github.com/william-spongberg/KindleFetch.koplugin) - Search Library Genesis, Z-Library, Internet Archive, Project Gutenberg and your own Calibre or OPDS libraries at once, and download books straight to your e-reader. ⭐ 76+
 - [legado.koplugin](https://github.com/pengcw/legado.koplugin) - Web fiction reading plugin with Legado library support — browse and read from web sources. ⭐ 166+
 - [lofter.koplugin](https://github.com/ygud/lofter.koplugin) - LOFTER online fiction and article reader plugin for KOReader with search, tags, personal subscriptions, and offline cache.
 - [rakuyomi](https://github.com/hanatsumi/rakuyomi) - Manga reader plugin for KOReader with source/repository support. ⭐ 221+
