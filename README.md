@@ -84,6 +84,7 @@
 
 *Large language model integrations for reading assistance, translation, and summarization.*
 
+- [ai_lookup.koplugin](https://github.com/jpestanasalinas/ai_lookup.koplugin) - AI dictionary that explains a selected word or phrase in the context of your book, with offline saved answers.
 - [assistant.koplugin](https://github.com/omer-faruq/assistant.koplugin) - AI helper supporting Claude, GPT-4, Gemini, DeepSeek, Ollama, and more. Interact with AI while reading — translate, summarize, explain passages. ⭐ 442+
 - [koassistant.koplugin](https://github.com/zeeyado/koassistant.koplugin) - Another powerful AI assistant plugin integrated into KOReader with configurable model support. ⭐ 59+
 
