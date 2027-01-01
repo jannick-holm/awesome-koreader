@@ -310,6 +310,7 @@ These are documented on the [User Patches Wiki](https://github.com/koreader/kore
 
 *Customize the visual appearance of KOReader.*
 
+- [Bookshelf Theme Creator](https://github.com/EzaelAdonai/bookshelf-theme-creator) - Windows app for making and editing [Bookshelf](https://github.com/AndyHazz/bookshelf.koplugin) plugin themes from your own pictures, with a live preview of the shelf and sending to a Kindle over Wi-Fi.
 - [Project: Title themes](https://github.com/joshuacant/ProjectTitle) - Project: Title supports icon packs and theming through user patches.
 - [readerbackdrop](https://www.readerbackdrop.com) - A collection of screensavers for KOReader devices.
 - [SeriousHornet icon patches](https://github.com/SeriousHornet/KOReader.patches) - Custom status icons and rounded cover patches for a polished look.
